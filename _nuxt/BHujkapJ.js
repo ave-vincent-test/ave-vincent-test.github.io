@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t}from"./CtgnBcW4.js";import{a as r}from"./91_8rRdf.js";function i(i){if(null==i||""===i)return"";const s=t(i);return s.isFinite()?`${r(s.times(100))}%`:""}export{i as t};

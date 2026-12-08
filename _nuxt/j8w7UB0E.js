@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Bo as s}from"./CqJwEbKa.js";import{B as t,Ht as a,O as e,P as r,at as m,tt as o,wt as i}from"./C8gzw2uc.js";import{t as c}from"./TLn5_BAQ.js";import{t as f}from"./Cwmq1c9A.js";t(),i();var l={class:"flex items-center justify-center flex-col"},p={key:0,src:c,alt:""},j={key:1,src:f,alt:""},n=r({__name:"aveEmpty",setup(t){const r=s();return(s,t)=>(o(),e("div",l,[a(r).isDark?(o(),e("img",p)):(o(),e("img",j)),m(s.$slots,"default")]))}}),u=Object.assign(n,{__name:"AveEmpty"});export{u as t};

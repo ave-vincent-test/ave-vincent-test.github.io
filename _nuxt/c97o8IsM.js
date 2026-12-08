@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{wt as o}from"./BRGiryi2.js";import{Ao as t}from"./CqJwEbKa.js";function r(r){const{$api:s}=o();return s(`${t}/group_counts`,{method:"get",query:r?{chain:r}:{}})}export{r as t};

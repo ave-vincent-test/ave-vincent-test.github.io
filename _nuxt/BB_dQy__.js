@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{B as s,E as a,P as t,tt as o}from"./C8gzw2uc.js";import{t as r}from"./1Sqwr869.js";s();var m=t({__name:"index",setup:s=>(s,t)=>(o(),a(r,{"is-monitor":!0}))});export{m as default};
