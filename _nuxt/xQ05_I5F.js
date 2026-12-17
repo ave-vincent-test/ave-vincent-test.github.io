@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{B as t,E as s,tt as o}from"./C8gzw2uc.js";import{t as r}from"./prY6im3R.js";import{t as a}from"./Dhnr_NV-.js";t();var e=Object.assign(a({},[["render",function(t,a){return o(),s(r,{name:"custom:select-down",class:"text-6px"})}]]),{__name:"SuffixIcon"});export{e as t};

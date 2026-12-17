@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{o}from"./BWxfq_Hp.js";import{Ns as t}from"./CEpfIddm.js";function r(r){const{$api:s}=o();return s(`${t}/group_counts`,{method:"get",query:r?{chain:r}:{}})}export{r as t};

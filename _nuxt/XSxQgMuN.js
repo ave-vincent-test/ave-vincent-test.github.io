@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{B as s,O as a,P as t,Qt as o,at as e,hn as p,tt as r}from"./C8gzw2uc.js";import{t as c}from"./Dhnr_NV-.js";s(),o();var i=c(t({__name:"DexTag",props:{kind:{}},setup:s=>(t,o)=>(r(),a("span",{class:p(["cc-dex-tag","success"===s.kind?"is-success":"is-primary"])},[e(t.$slots,"default",{},void 0,!0)],2))}),[["__scopeId","data-v-24b8b167"]]);export{i as t};
